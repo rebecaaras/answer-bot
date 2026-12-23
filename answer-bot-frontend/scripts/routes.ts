@@ -1,0 +1,25 @@
+export const SITE_URL = 'https://example.com'
+
+export interface SitemapPage {
+  loc: string
+  changefreq: string
+  priority: string
+  lastmod?: string
+}
+
+export const STATIC_PAGES: SitemapPage[] = [
+  { loc: '/', changefreq: 'monthly', priority: '1.0' },
+  { loc: '/about', changefreq: 'monthly', priority: '0.8' },
+]
+
+export function getDynamicPages(): SitemapPage[] {
+  return []
+}
+
+export function getSitemapPages(): SitemapPage[] {
+  return [...STATIC_PAGES, ...getDynamicPages()]
+}
+
+export function getRoutePaths(): string[] {
+  return getSitemapPages().map((page) => page.loc)
+}
