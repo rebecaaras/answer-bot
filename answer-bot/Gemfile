@@ -6,7 +6,11 @@ ruby FoobaraAnswerBot::AnswerBotFrontent::MINIMUM_RUBY_VERSION
 gemspec
 
 gem "foobara-dotenv-loader", "< 2.0.0"
+gem "foobara-rack-connector"
 gem "foobara-sh-cli-connector"
+gem "puma"
+gem "rackup"
+gem "rerun"
 
 gem "rake"
 
