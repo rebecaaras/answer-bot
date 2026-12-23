@@ -286,6 +286,7 @@ DEPENDENCIES
   foobara-answer-bot-answer-bot-frontent!
   foobara-dotenv-loader (< 2.0.0)
   foobara-rubocop-rules (>= 1.0.0)
+  foobara-sh-cli-connector
   foobara-spec-helpers (< 2.0.0)
   guard-rspec
   irb
