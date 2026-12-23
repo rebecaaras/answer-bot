@@ -1,0 +1,32 @@
+{
+  "files": [
+    "FoobaraDemo/AnswerBot/Ask/Errors.ts",
+    "FoobaraDemo/AnswerBot/Ask/Inputs.ts",
+    "FoobaraDemo/AnswerBot/Ask/Result.ts",
+    "FoobaraDemo/AnswerBot/Ask/index.ts",
+    "FoobaraDemo/AnswerBot/Ask/manifest.json",
+    "FoobaraDemo/AnswerBot/config.ts",
+    "FoobaraDemo/AnswerBot/index.ts",
+    "FoobaraDemo/AnswerBot/manifest.json",
+    "FoobaraDemo/config.ts",
+    "FoobaraDemo/index.ts",
+    "FoobaraDemo/manifest.json",
+    "GlobalDomain/errors/Foobara/Value/Processor/Casting/CannotCastError.ts",
+    "Types/attributes/errors/MissingRequiredAttributeError.ts",
+    "Types/attributes/errors/UnexpectedAttributesError.ts",
+    "base/DataPath.ts",
+    "base/Entity.ts",
+    "base/Error.ts",
+    "base/Model.ts",
+    "base/Outcome.ts",
+    "base/Query.ts",
+    "base/QueryCache.ts",
+    "base/RemoteCommand.ts",
+    "base/RemoteCommandTypes.ts",
+    "hooks/useQuery.ts",
+    "manifest.json"
+  ],
+  "metadata": {
+    "files_generator": "0.2.5"
+  }
+}

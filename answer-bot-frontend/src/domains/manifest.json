@@ -1,0 +1,793 @@
+{
+  "command": {
+    "FoobaraDemo::AnswerBot::Ask": {
+      "scoped_path": [
+        "Ask"
+      ],
+      "scoped_name": "Ask",
+      "scoped_short_name": "Ask",
+      "scoped_prefix": null,
+      "scoped_full_path": [
+        "FoobaraDemo",
+        "AnswerBot",
+        "Ask"
+      ],
+      "scoped_full_name": "FoobaraDemo::AnswerBot::Ask",
+      "scoped_category": "command",
+      "reference": "FoobaraDemo::AnswerBot::Ask",
+      "domain": "AnswerBot",
+      "organization": "FoobaraDemo",
+      "parent": [
+        "domain",
+        "AnswerBot"
+      ],
+      "types_depended_on": [
+        "array",
+        "atomic_duck",
+        "attributes",
+        "duck",
+        "string",
+        "symbol"
+      ],
+      "inputs_types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "string",
+        "symbol"
+      ],
+      "result_types_depended_on": [
+        "array",
+        "atomic_duck",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "errors_types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        },
+        "data.missing_required_attribute": {
+          "category": "data",
+          "symbol": "missing_required_attribute",
+          "key": "data.missing_required_attribute",
+          "error": "attributes::SupportedValidators::Required::MissingRequiredAttributeError"
+        },
+        "data.question.cannot_cast": {
+          "path": [
+            "question"
+          ],
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.question.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        },
+        "data.question.missing_required_attribute": {
+          "path": [
+            "question"
+          ],
+          "category": "data",
+          "symbol": "missing_required_attribute",
+          "key": "data.question.missing_required_attribute",
+          "error": "attributes::SupportedValidators::Required::MissingRequiredAttributeError"
+        },
+        "data.unexpected_attributes": {
+          "category": "data",
+          "symbol": "unexpected_attributes",
+          "key": "data.unexpected_attributes",
+          "error": "attributes::SupportedProcessors::ElementTypeDeclarations::UnexpectedAttributesError"
+        }
+      },
+      "inputs_type": {
+        "type": "attributes",
+        "element_type_declarations": {
+          "question": {
+            "description": "Whatever you want to know",
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ]
+      },
+      "description": "Ask  question... But a useful answer is not garanteed.",
+      "result_type": "string",
+      "serializers": [
+        "Foobara::CommandConnectors::Serializers::ErrorsSerializer",
+        "Foobara::CommandConnectors::Serializers::AtomicSerializer",
+        "Foobara::CommandConnectors::Serializers::JsonSerializer"
+      ]
+    }
+  },
+  "domain": {
+    "AnswerBot": {
+      "scoped_path": [
+        "AnswerBot"
+      ],
+      "scoped_short_name": "AnswerBot",
+      "types": [],
+      "commands": [
+        "FoobaraDemo::AnswerBot::Ask"
+      ],
+      "domain": "AnswerBot",
+      "organization": "FoobaraDemo",
+      "parent": [
+        "organization",
+        "FoobaraDemo"
+      ],
+      "reference": "AnswerBot",
+      "scoped_category": "domain",
+      "scoped_full_name": "FoobaraDemo::AnswerBot",
+      "scoped_full_path": [
+        "FoobaraDemo",
+        "AnswerBot"
+      ],
+      "scoped_name": "AnswerBot",
+      "scoped_prefix": null
+    },
+    "Foobara::CommandConnectors": {
+      "scoped_path": [
+        "CommandConnectors"
+      ],
+      "scoped_short_name": "CommandConnectors",
+      "types": [],
+      "commands": [],
+      "domain": "Foobara::CommandConnectors",
+      "organization": "Foobara",
+      "parent": [
+        "organization",
+        "Foobara"
+      ],
+      "reference": "Foobara::CommandConnectors",
+      "scoped_category": "domain",
+      "scoped_full_name": "Foobara::CommandConnectors",
+      "scoped_full_path": [
+        "Foobara",
+        "CommandConnectors"
+      ],
+      "scoped_name": "CommandConnectors",
+      "scoped_prefix": null
+    },
+    "Foobara::Value": {
+      "scoped_path": [
+        "Value"
+      ],
+      "scoped_short_name": "Value",
+      "types": [],
+      "commands": [],
+      "domain": "Foobara::Value",
+      "organization": "Foobara",
+      "parent": [
+        "organization",
+        "Foobara"
+      ],
+      "reference": "Foobara::Value",
+      "scoped_category": "domain",
+      "scoped_full_name": "Foobara::Value",
+      "scoped_full_path": [
+        "Foobara",
+        "Value"
+      ],
+      "scoped_name": "Value",
+      "scoped_prefix": null
+    },
+    "global_organization::global_domain": {
+      "scoped_path": [],
+      "scoped_short_name": null,
+      "types": [
+        "array",
+        "associative_array",
+        "atomic_duck",
+        "attributes",
+        "duck",
+        "duckture",
+        "string",
+        "symbol"
+      ],
+      "commands": [],
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "organization",
+        "global_organization"
+      ],
+      "reference": "global_organization::global_domain",
+      "scoped_category": "domain",
+      "scoped_full_name": "",
+      "scoped_full_path": [],
+      "scoped_name": null,
+      "scoped_prefix": []
+    }
+  },
+  "error": {
+    "Foobara::Value::DataError": {
+      "scoped_path": [
+        "Foobara",
+        "Value",
+        "DataError"
+      ],
+      "scoped_name": "Foobara::Value::DataError",
+      "scoped_short_name": "DataError",
+      "scoped_prefix": [
+        "Foobara",
+        "Value"
+      ],
+      "scoped_full_path": [
+        "Foobara",
+        "Value",
+        "DataError"
+      ],
+      "scoped_full_name": "Foobara::Value::DataError",
+      "scoped_category": "error",
+      "reference": "Foobara::Value::DataError",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "category": "data",
+      "symbol": "data",
+      "context_type_declaration": {
+        "type": "attributes",
+        "element_type_declarations": {
+          "attribute_name": "symbol",
+          "value": "duck"
+        }
+      },
+      "is_fatal": false,
+      "error_class": "Foobara::Value::DataError"
+    },
+    "Foobara::Value::Processor::Casting::CannotCastError": {
+      "scoped_path": [
+        "Foobara",
+        "Value",
+        "Processor",
+        "Casting",
+        "CannotCastError"
+      ],
+      "scoped_name": "Foobara::Value::Processor::Casting::CannotCastError",
+      "scoped_short_name": "CannotCastError",
+      "scoped_prefix": [
+        "Foobara",
+        "Value",
+        "Processor",
+        "Casting"
+      ],
+      "scoped_full_path": [
+        "Foobara",
+        "Value",
+        "Processor",
+        "Casting",
+        "CannotCastError"
+      ],
+      "scoped_full_name": "Foobara::Value::Processor::Casting::CannotCastError",
+      "scoped_category": "error",
+      "reference": "Foobara::Value::Processor::Casting::CannotCastError",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "category": "data",
+      "symbol": "cannot_cast",
+      "context_type_declaration": {
+        "type": "attributes",
+        "element_type_declarations": {
+          "cast_to": "duck",
+          "value": "duck",
+          "attribute_name": "symbol"
+        }
+      },
+      "is_fatal": true,
+      "error_class": "Foobara::Value::Processor::Casting::CannotCastError",
+      "base_error": "Foobara::Value::DataError"
+    },
+    "attributes::SupportedProcessors::ElementTypeDeclarations::UnexpectedAttributesError": {
+      "scoped_path": [
+        "UnexpectedAttributesError"
+      ],
+      "scoped_name": "UnexpectedAttributesError",
+      "scoped_short_name": "UnexpectedAttributesError",
+      "scoped_prefix": null,
+      "scoped_full_path": [
+        "attributes",
+        "SupportedProcessors",
+        "ElementTypeDeclarations",
+        "UnexpectedAttributesError"
+      ],
+      "scoped_full_name": "attributes::SupportedProcessors::ElementTypeDeclarations::UnexpectedAttributesError",
+      "scoped_category": "error",
+      "reference": "attributes::SupportedProcessors::ElementTypeDeclarations::UnexpectedAttributesError",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "type",
+        "attributes"
+      ],
+      "types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "category": "data",
+      "symbol": "unexpected_attributes",
+      "context_type_declaration": {
+        "type": "attributes",
+        "element_type_declarations": {
+          "unexpected_attributes": {
+            "type": "array",
+            "element_type_declaration": "symbol"
+          },
+          "allowed_attributes": {
+            "type": "array",
+            "element_type_declaration": "symbol"
+          }
+        }
+      },
+      "is_fatal": true,
+      "error_class": "Foobara::BuiltinTypes::Attributes::SupportedProcessors::ElementTypeDeclarations::UnexpectedAttributesError",
+      "base_error": "Foobara::Value::DataError"
+    },
+    "attributes::SupportedValidators::Required::MissingRequiredAttributeError": {
+      "scoped_path": [
+        "MissingRequiredAttributeError"
+      ],
+      "scoped_name": "MissingRequiredAttributeError",
+      "scoped_short_name": "MissingRequiredAttributeError",
+      "scoped_prefix": null,
+      "scoped_full_path": [
+        "attributes",
+        "SupportedValidators",
+        "Required",
+        "MissingRequiredAttributeError"
+      ],
+      "scoped_full_name": "attributes::SupportedValidators::Required::MissingRequiredAttributeError",
+      "scoped_category": "error",
+      "reference": "attributes::SupportedValidators::Required::MissingRequiredAttributeError",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "type",
+        "attributes"
+      ],
+      "types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "category": "data",
+      "symbol": "missing_required_attribute",
+      "context_type_declaration": {
+        "type": "attributes",
+        "element_type_declarations": {
+          "attribute_name": "symbol"
+        }
+      },
+      "is_fatal": true,
+      "error_class": "Foobara::BuiltinTypes::Attributes::SupportedValidators::Required::MissingRequiredAttributeError",
+      "base_error": "Foobara::Value::DataError"
+    }
+  },
+  "organization": {
+    "Foobara": {
+      "scoped_path": [
+        "Foobara"
+      ],
+      "scoped_name": "Foobara",
+      "scoped_short_name": "Foobara",
+      "scoped_prefix": null,
+      "scoped_full_path": [
+        "Foobara"
+      ],
+      "scoped_full_name": "Foobara",
+      "scoped_category": "organization",
+      "reference": "Foobara",
+      "domain": "global_organization::global_domain",
+      "organization": "Foobara",
+      "domains": [
+        "Foobara::CommandConnectors",
+        "Foobara::Value"
+      ]
+    },
+    "FoobaraDemo": {
+      "scoped_path": [
+        "FoobaraDemo"
+      ],
+      "scoped_name": "FoobaraDemo",
+      "scoped_short_name": "FoobaraDemo",
+      "scoped_prefix": null,
+      "scoped_full_path": [
+        "FoobaraDemo"
+      ],
+      "scoped_full_name": "FoobaraDemo",
+      "scoped_category": "organization",
+      "reference": "FoobaraDemo",
+      "domain": "global_organization::global_domain",
+      "organization": "FoobaraDemo",
+      "domains": [
+        "AnswerBot"
+      ]
+    },
+    "global_organization": {
+      "scoped_path": [],
+      "scoped_name": null,
+      "scoped_short_name": null,
+      "scoped_prefix": [],
+      "scoped_full_path": [],
+      "scoped_full_name": "",
+      "scoped_category": "organization",
+      "reference": "global_organization",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "domains": [
+        "global_organization::global_domain"
+      ]
+    }
+  },
+  "type": {
+    "array": {
+      "scoped_path": [
+        "array"
+      ],
+      "scoped_name": "array",
+      "scoped_short_name": "array",
+      "scoped_prefix": [],
+      "scoped_full_path": [
+        "array"
+      ],
+      "scoped_full_name": "array",
+      "scoped_category": "type",
+      "reference": "array",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "declaration_data": "array",
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        }
+      },
+      "name": "array",
+      "target_classes": [
+        "Array"
+      ],
+      "types_depended_on": [
+        "attributes",
+        "duck",
+        "duckture",
+        "symbol"
+      ],
+      "builtin": true,
+      "description": "Built-in array type",
+      "base_type": "duckture"
+    },
+    "associative_array": {
+      "scoped_path": [
+        "associative_array"
+      ],
+      "scoped_name": "associative_array",
+      "scoped_short_name": "associative_array",
+      "scoped_prefix": [],
+      "scoped_full_path": [
+        "associative_array"
+      ],
+      "scoped_full_name": "associative_array",
+      "scoped_category": "type",
+      "reference": "associative_array",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "declaration_data": "associative_array",
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        }
+      },
+      "name": "associative_array",
+      "target_classes": [
+        "Hash"
+      ],
+      "types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "duckture",
+        "symbol"
+      ],
+      "builtin": true,
+      "description": "Built-in associative_array type",
+      "base_type": "duckture"
+    },
+    "atomic_duck": {
+      "scoped_path": [
+        "atomic_duck"
+      ],
+      "scoped_name": "atomic_duck",
+      "scoped_short_name": "atomic_duck",
+      "scoped_prefix": [],
+      "scoped_full_path": [
+        "atomic_duck"
+      ],
+      "scoped_full_name": "atomic_duck",
+      "scoped_category": "type",
+      "reference": "atomic_duck",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "declaration_data": "atomic_duck",
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        }
+      },
+      "name": "atomic_duck",
+      "target_classes": [
+        "Object"
+      ],
+      "types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "builtin": true,
+      "description": "Built-in atomic_duck type",
+      "base_type": "duck"
+    },
+    "attributes": {
+      "scoped_path": [
+        "attributes"
+      ],
+      "scoped_name": "attributes",
+      "scoped_short_name": "attributes",
+      "scoped_prefix": [],
+      "scoped_full_path": [
+        "attributes"
+      ],
+      "scoped_full_name": "attributes",
+      "scoped_category": "type",
+      "reference": "attributes",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "declaration_data": "attributes",
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        }
+      },
+      "name": "attributes",
+      "types_depended_on": [
+        "array",
+        "associative_array",
+        "duck",
+        "symbol"
+      ],
+      "builtin": true,
+      "description": "Built-in attributes type",
+      "base_type": "associative_array"
+    },
+    "duck": {
+      "scoped_path": [
+        "duck"
+      ],
+      "scoped_name": "duck",
+      "scoped_short_name": "duck",
+      "scoped_prefix": [],
+      "scoped_full_path": [
+        "duck"
+      ],
+      "scoped_full_name": "duck",
+      "scoped_category": "type",
+      "reference": "duck",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "declaration_data": "duck",
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        }
+      },
+      "name": "duck",
+      "target_classes": [
+        "Object"
+      ],
+      "types_depended_on": [
+        "array",
+        "attributes",
+        "symbol"
+      ],
+      "builtin": true,
+      "description": "Built-in duck type",
+      "base_type": null
+    },
+    "duckture": {
+      "scoped_path": [
+        "duckture"
+      ],
+      "scoped_name": "duckture",
+      "scoped_short_name": "duckture",
+      "scoped_prefix": [],
+      "scoped_full_path": [
+        "duckture"
+      ],
+      "scoped_full_name": "duckture",
+      "scoped_category": "type",
+      "reference": "duckture",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "declaration_data": "duckture",
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        }
+      },
+      "name": "duckture",
+      "target_classes": [
+        "Object"
+      ],
+      "types_depended_on": [
+        "array",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "builtin": true,
+      "description": "Built-in duckture type",
+      "base_type": "duck"
+    },
+    "string": {
+      "scoped_path": [
+        "string"
+      ],
+      "scoped_name": "string",
+      "scoped_short_name": "string",
+      "scoped_prefix": [],
+      "scoped_full_path": [
+        "string"
+      ],
+      "scoped_full_name": "string",
+      "scoped_category": "type",
+      "reference": "string",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "declaration_data": "string",
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        }
+      },
+      "name": "string",
+      "target_classes": [
+        "String"
+      ],
+      "types_depended_on": [
+        "array",
+        "atomic_duck",
+        "attributes",
+        "duck",
+        "symbol"
+      ],
+      "builtin": true,
+      "description": "Built-in string type",
+      "base_type": "atomic_duck"
+    },
+    "symbol": {
+      "scoped_path": [
+        "symbol"
+      ],
+      "scoped_name": "symbol",
+      "scoped_short_name": "symbol",
+      "scoped_prefix": [],
+      "scoped_full_path": [
+        "symbol"
+      ],
+      "scoped_full_name": "symbol",
+      "scoped_category": "type",
+      "reference": "symbol",
+      "domain": "global_organization::global_domain",
+      "organization": "global_organization",
+      "parent": [
+        "domain",
+        "global_organization::global_domain"
+      ],
+      "declaration_data": "symbol",
+      "possible_errors": {
+        "data.cannot_cast": {
+          "category": "data",
+          "symbol": "cannot_cast",
+          "key": "data.cannot_cast",
+          "error": "Foobara::Value::Processor::Casting::CannotCastError"
+        }
+      },
+      "name": "symbol",
+      "target_classes": [
+        "Symbol"
+      ],
+      "types_depended_on": [
+        "array",
+        "atomic_duck",
+        "attributes",
+        "duck"
+      ],
+      "builtin": true,
+      "description": "Built-in symbol type",
+      "base_type": "atomic_duck"
+    }
+  },
+  "metadata": {
+    "when": "2026-12-23 18:24:50 -0300",
+    "foobara_version": "0.8.3",
+    "url": "http://localhost:9292/manifest"
+  }
+}

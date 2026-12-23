@@ -1,0 +1,25 @@
+{
+  "scoped_path": [
+    "AnswerBot"
+  ],
+  "scoped_short_name": "AnswerBot",
+  "types": [],
+  "commands": [
+    "FoobaraDemo::AnswerBot::Ask"
+  ],
+  "domain": "AnswerBot",
+  "organization": "FoobaraDemo",
+  "parent": [
+    "organization",
+    "FoobaraDemo"
+  ],
+  "reference": "AnswerBot",
+  "scoped_category": "domain",
+  "scoped_full_name": "FoobaraDemo::AnswerBot",
+  "scoped_full_path": [
+    "FoobaraDemo",
+    "AnswerBot"
+  ],
+  "scoped_name": "AnswerBot",
+  "scoped_prefix": null
+}

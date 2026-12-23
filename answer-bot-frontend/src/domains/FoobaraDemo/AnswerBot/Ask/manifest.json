@@ -1,0 +1,107 @@
+{
+  "scoped_path": [
+    "Ask"
+  ],
+  "scoped_name": "Ask",
+  "scoped_short_name": "Ask",
+  "scoped_prefix": null,
+  "scoped_full_path": [
+    "FoobaraDemo",
+    "AnswerBot",
+    "Ask"
+  ],
+  "scoped_full_name": "FoobaraDemo::AnswerBot::Ask",
+  "scoped_category": "command",
+  "reference": "FoobaraDemo::AnswerBot::Ask",
+  "domain": "AnswerBot",
+  "organization": "FoobaraDemo",
+  "parent": [
+    "domain",
+    "AnswerBot"
+  ],
+  "types_depended_on": [
+    "array",
+    "atomic_duck",
+    "attributes",
+    "duck",
+    "string",
+    "symbol"
+  ],
+  "inputs_types_depended_on": [
+    "array",
+    "attributes",
+    "duck",
+    "string",
+    "symbol"
+  ],
+  "result_types_depended_on": [
+    "array",
+    "atomic_duck",
+    "attributes",
+    "duck",
+    "symbol"
+  ],
+  "errors_types_depended_on": [
+    "array",
+    "attributes",
+    "duck",
+    "symbol"
+  ],
+  "possible_errors": {
+    "data.cannot_cast": {
+      "category": "data",
+      "symbol": "cannot_cast",
+      "key": "data.cannot_cast",
+      "error": "Foobara::Value::Processor::Casting::CannotCastError"
+    },
+    "data.missing_required_attribute": {
+      "category": "data",
+      "symbol": "missing_required_attribute",
+      "key": "data.missing_required_attribute",
+      "error": "attributes::SupportedValidators::Required::MissingRequiredAttributeError"
+    },
+    "data.question.cannot_cast": {
+      "path": [
+        "question"
+      ],
+      "category": "data",
+      "symbol": "cannot_cast",
+      "key": "data.question.cannot_cast",
+      "error": "Foobara::Value::Processor::Casting::CannotCastError"
+    },
+    "data.question.missing_required_attribute": {
+      "path": [
+        "question"
+      ],
+      "category": "data",
+      "symbol": "missing_required_attribute",
+      "key": "data.question.missing_required_attribute",
+      "error": "attributes::SupportedValidators::Required::MissingRequiredAttributeError"
+    },
+    "data.unexpected_attributes": {
+      "category": "data",
+      "symbol": "unexpected_attributes",
+      "key": "data.unexpected_attributes",
+      "error": "attributes::SupportedProcessors::ElementTypeDeclarations::UnexpectedAttributesError"
+    }
+  },
+  "inputs_type": {
+    "type": "attributes",
+    "element_type_declarations": {
+      "question": {
+        "description": "Whatever you want to know",
+        "type": "string"
+      }
+    },
+    "required": [
+      "question"
+    ]
+  },
+  "description": "Ask  question... But a useful answer is not garanteed.",
+  "result_type": "string",
+  "serializers": [
+    "Foobara::CommandConnectors::Serializers::ErrorsSerializer",
+    "Foobara::CommandConnectors::Serializers::AtomicSerializer",
+    "Foobara::CommandConnectors::Serializers::JsonSerializer"
+  ]
+}
