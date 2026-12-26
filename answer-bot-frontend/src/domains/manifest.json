@@ -134,52 +134,6 @@
       "scoped_name": "AnswerBot",
       "scoped_prefix": null
     },
-    "Foobara::CommandConnectors": {
-      "scoped_path": [
-        "CommandConnectors"
-      ],
-      "scoped_short_name": "CommandConnectors",
-      "types": [],
-      "commands": [],
-      "domain": "Foobara::CommandConnectors",
-      "organization": "Foobara",
-      "parent": [
-        "organization",
-        "Foobara"
-      ],
-      "reference": "Foobara::CommandConnectors",
-      "scoped_category": "domain",
-      "scoped_full_name": "Foobara::CommandConnectors",
-      "scoped_full_path": [
-        "Foobara",
-        "CommandConnectors"
-      ],
-      "scoped_name": "CommandConnectors",
-      "scoped_prefix": null
-    },
-    "Foobara::Value": {
-      "scoped_path": [
-        "Value"
-      ],
-      "scoped_short_name": "Value",
-      "types": [],
-      "commands": [],
-      "domain": "Foobara::Value",
-      "organization": "Foobara",
-      "parent": [
-        "organization",
-        "Foobara"
-      ],
-      "reference": "Foobara::Value",
-      "scoped_category": "domain",
-      "scoped_full_name": "Foobara::Value",
-      "scoped_full_path": [
-        "Foobara",
-        "Value"
-      ],
-      "scoped_name": "Value",
-      "scoped_prefix": null
-    },
     "global_organization::global_domain": {
       "scoped_path": [],
       "scoped_short_name": null,
@@ -394,26 +348,6 @@
     }
   },
   "organization": {
-    "Foobara": {
-      "scoped_path": [
-        "Foobara"
-      ],
-      "scoped_name": "Foobara",
-      "scoped_short_name": "Foobara",
-      "scoped_prefix": null,
-      "scoped_full_path": [
-        "Foobara"
-      ],
-      "scoped_full_name": "Foobara",
-      "scoped_category": "organization",
-      "reference": "Foobara",
-      "domain": "global_organization::global_domain",
-      "organization": "Foobara",
-      "domains": [
-        "Foobara::CommandConnectors",
-        "Foobara::Value"
-      ]
-    },
     "FoobaraDemo": {
       "scoped_path": [
         "FoobaraDemo"
@@ -786,8 +720,8 @@
     }
   },
   "metadata": {
-    "when": "2026-12-23 18:24:50 -0300",
+    "when": "2026-12-26 14:19:51 -0300",
     "foobara_version": "0.8.3",
-    "url": "http://localhost:9292/manifest"
+    "url": "http://127.0.0.1:9292/manifest"
   }
 }
